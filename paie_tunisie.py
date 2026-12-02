@@ -203,4 +203,4 @@ with onglet3:
         ORDER BY f.id DESC
     """, conn)
     conn.close()
-    st.dataframe(df_hist, use_container_width=
+    st.dataframe(df_hist, use_container_width=True)
