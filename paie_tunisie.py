@@ -47,10 +47,10 @@ def calculer_irpp_annuel(revenu_imposable_annuel: float) -> float:
         return 0.0
     impot = 0.0
     tranches = [
-        (5000, 20000, 0.26),
-        (20000, 30000, 0.28),
-        (30000, 50000, 0.32),
-        (50000, float("inf"), 0.35),
+        (5000, 10000, 0.15),
+        (10000, 20000, 0.25),
+        (20000, 50000, 0.30),
+        (50000, float("inf"), 0.38),
     ]
     for bas, haut, taux in tranches:
         if revenu_imposable_annuel > bas:
