@@ -109,7 +109,7 @@ def generer_pdf(emp, mois, primes, jours_absence, jours_conges, calc) -> bytes:
         ("Primes & indemnites", f"+ {primes:.3f} TND"),
         ("Retenue absences", f"- {calc['retenue_absence']:.3f} TND"),
         ("SALAIRE BRUT", f"{calc['brut']:.3f} TND"),
-        ("Cotisation CNSS (9.18%)", f"- {calc['cnss']:.3f} TND"),
+        ("Cotisation CNSS (9.68%)", f"- {calc['cnss']:.3f} TND"),
         ("Retenue IRPP", f"- {calc['irpp']:.3f} TND"),
         ("Contribution CSS (0.5%)", f"- {calc['css']:.3f} TND"),
         ("NET A PAYER", f"{calc['net']:.3f} TND"),
